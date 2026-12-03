@@ -136,7 +136,7 @@ function kirimWhatsApp() {
     }
 
     let total = (produkDipilih.harga * jumlah).toLocaleString("id-ID");
-    let nomorWA = "6289697318365"; // pentingg
+    let nomorWA = "6282144861133"; // pentingg
     let pesan = `Halo Klepon Legend, saya mau pesan:\n` +
                 `Menu: ${produkDipilih.nama}\n` +
                 `Jumlah: ${jumlah} pcs\n` +
